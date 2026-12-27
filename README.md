@@ -3,3 +3,6 @@
 -  I am the developer of DIGITAL FORTRESS website and its affiliates.
 -  Or paste these link in your browser.....
 -  https://namrithnair.pages.dev
+![Namrith Nair](assets/header.svg)
+
+[![Play Neon Racer](assets/play.svg)](https://enigmaracer.pages.dev/)
